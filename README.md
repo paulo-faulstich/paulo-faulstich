@@ -16,13 +16,25 @@ I care about whether a system solves a useful problem, how it behaves when thing
 
 Each case goes from the problem to working code, with PM artifacts (problem frame, PRD, metrics, roadmap), AI evals where there is an agent, and a short walkthrough video in the README.
 
-| Case | What it is | Area |
-|---|---|---|
-| [**Trilho Pay**](https://github.com/paulo-faulstich/trilho-pay) | A sandbox payments API with a ledger, webhooks and a console. An AI agent handles routine refunds inside server-enforced limits, and the rest waits for a person. | Payments · API platform · AI agents |
-| [**STAR Loyalty**](https://github.com/paulo-faulstich/hedera-star-loyalty) | Tokenized loyalty on Hedera: every reward and redemption on a public ledger. The member's AI agent spends points inside a budget the network enforces. | Agentic commerce · Tokenization · Web3 |
-| [**EV ChargeOps**](https://github.com/paulo-faulstich/ev-charging-billing) | Billing for shared EV chargers with a monthly closing residents can audit. When a month is blocked, an AI agent investigates and proposes fixes the manager approves. | Billing · Reconciliation · AI evals |
-| [**Citizen Assist AI**](https://github.com/paulo-faulstich/citizen-assist-ai) | A guide to 15 verified GOV.BR services with sourced, deterministic answers. An AI agent rereads the official pages and proposes cited fixes a person approves. | GovTech · Human-in-the-loop · AI agents |
-| [**RPC Reliability Monitor**](https://github.com/paulo-faulstich/rpc-reliability-monitor) | A health check for a Web3 product's RPC layer: it compares providers on the same data feed and recommends which one to trust. | Web3 infrastructure · Reliability |
+### [Trilho Pay](https://github.com/paulo-faulstich/trilho-pay)
+
+A sandbox payments API with a ledger, webhooks and a console for developers and operations. An AI agent handles routine refunds inside server-enforced limits, and the rest waits for a person.
+
+### [STAR Loyalty](https://github.com/paulo-faulstich/hedera-star-loyalty)
+
+Tokenized loyalty on Hedera, built for agentic commerce. Every reward and redemption is traceable on a public ledger, and the member's AI agent spends points inside a budget the network enforces.
+
+### [EV ChargeOps](https://github.com/paulo-faulstich/ev-charging-billing)
+
+Billing for shared EV chargers, with a monthly closing residents can audit. When a month is blocked, an AI agent investigates and proposes the fixes, and the manager approves each one.
+
+### [Citizen Assist AI](https://github.com/paulo-faulstich/citizen-assist-ai)
+
+A guide to 15 verified GOV.BR services with deterministic answers, each with its source and the date it was checked. An AI agent rereads the official pages and proposes cited fixes a person approves.
+
+### [RPC Reliability Monitor](https://github.com/paulo-faulstich/rpc-reliability-monitor)
+
+A health check for a Web3 product's RPC layer: it compares providers on the same data feed and recommends which one to trust.
 
 ## Tools I built for myself
 
