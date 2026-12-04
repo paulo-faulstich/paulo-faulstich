@@ -4,7 +4,7 @@
 
 I started as a software engineer and still build. I connect product strategy with the systems that deliver it: payments, ledgers, APIs, loyalty platforms and tokenization, from framing the problem to leading delivery and testing the technical details.
 
-At **Twism**, I lead fintech and Web3 product work across payments, rewards, wallets and partner integrations. Before that, I co-founded **Nodo**, a digital product studio of about 70 people that was later acquired, and built products for clients including UnitedHealthcare, Qualcomm and Red Bull.
+Currently, I lead fintech and Web3 product work across payments, rewards, wallets and partner integrations. Before that, I co-founded a digital product studio of about 70 people and built products for brands such as UnitedHealthcare, Qualcomm, Microsoft, Audi and Red Bull. The studio was later acquired, and so was the civic engagement app we spun off from it.
 
 ## Current focus
 
