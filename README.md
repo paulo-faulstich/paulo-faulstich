@@ -42,7 +42,8 @@ A health check for a Web3 product's RPC layer: it compares providers on the same
 
 ## Academic work (FIAP, Computer Science)
 
-- [**EV ChargeOps, academic delivery**](https://github.com/paulo-faulstich/ev-chargeops): the original GoodWe + FIAP Enterprise Challenge 2026 project, in Portuguese. The English product case above grew out of it.
+- **Winner, FIAP Global Solution Space Connect 2026.** SELENE, an energy survival autopilot for a base at the lunar south pole: it projects how long the batteries last through the lunar night and plans the load cuts that keep the base alive without ever touching life support. The same engine runs an off-grid microgrid on Earth.
+- **3rd place, GoodWe + FIAP Enterprise Challenge 2026.** [EV ChargeOps, academic delivery](https://github.com/paulo-faulstich/ev-chargeops), in Portuguese. The English product case above grew out of it.
 - [**Citizen Assist AI, Global Solution 2026.2**](https://github.com/paulo-faulstich/citizen-assist-ai-aurora-siger): the original FIAP delivery, archived. The case above is its continuation.
 
 ## How I work
