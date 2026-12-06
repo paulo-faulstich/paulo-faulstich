@@ -22,11 +22,11 @@ Each case goes from the problem to working code, with PM artifacts (problem fram
 
 A sandbox payments API with a ledger, webhooks and a console for developers and operations. An AI agent handles routine refunds inside server-enforced limits, and the rest waits for a person.
 
-### [STAR Loyalty](https://github.com/paulo-faulstich/hedera-star-loyalty)
+### [Agent Wallet](https://github.com/paulo-faulstich/hedera-agent-wallet)
 
 `Agentic commerce · Tokenization · Digital assets`
 
-Tokenized loyalty on Hedera, built for agentic commerce. Every reward and redemption is traceable on a public ledger, and the member's AI agent spends points inside a budget the network enforces.
+A wallet on Hedera where the user signs a spending mandate for a shopping agent. The network holds the budget and refuses unknown payees, anything above a limit waits for the user's signature, and every action lands on an audit log the agent cannot write.
 
 ### [EV ChargeOps](https://github.com/paulo-faulstich/ev-charging-billing)
 
