@@ -66,7 +66,7 @@ Each case goes from the problem to working code, with PM artifacts (problem fram
 <a href="https://github.com/paulo-faulstich/fintech-cookbook"><img src="assets/cases/fintech-cookbook.png" alt="Fintech Cookbook — One fintech product decision. One experiment you can run. Every two weeks." width="100%"></a>
 <h3><a href="https://github.com/paulo-faulstich/fintech-cookbook">Fintech Cookbook</a></h3>
 <sub>Compliance · Payments · Open source</sub>
-<p>When should a merchant have to wait for a manual review? The first recipe compares two ways to screen merchants against sanctions lists.</p>
+<p>Each recipe explores a real-world fintech problem, the product decision behind it, and how to measure success. You can run every experiment yourself using simulated data or a sandbox.</p>
 <a href="https://github.com/paulo-faulstich/fintech-cookbook"><img src="https://img.shields.io/badge/Recipes-24292f?style=flat-square" alt="Recipes"></a>
 <a href="https://paulofaulstich.com/fintech-cookbook/"><img src="https://img.shields.io/badge/Newsletter-1F5C63?style=flat-square" alt="Newsletter"></a>
 </td>
