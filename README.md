@@ -14,7 +14,7 @@ I care about whether a system solves a useful problem, how it behaves when thing
 
 ## Product cases
 
-Each case goes from the problem to working code, with PM artifacts (problem frame, PRD, metrics, roadmap), AI evals where there is an agent, and a short walkthrough video in the README. The last card is Fintech Cookbook, an open catalog of runnable fintech recipes.
+Each case goes from the problem to working code, with PM artifacts (problem frame, PRD, metrics, roadmap), AI evals where there is an agent, and a short walkthrough video in the README. The last card is Fintech Cookbook, an open-source series about product decisions in fintech.
 
 <table>
 <tr>
@@ -63,10 +63,10 @@ Each case goes from the problem to working code, with PM artifacts (problem fram
 <a href="https://github.com/paulo-faulstich/rpc-reliability-monitor/tree/main/pm-operating-model"><img src="https://img.shields.io/badge/PM_artifacts-1F5C63?style=flat-square" alt="PM artifacts"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/paulo-faulstich/fintech-cookbook"><img src="assets/cases/fintech-cookbook.png" alt="Fintech Cookbook: runnable recipes for products that move money" width="100%"></a>
+<a href="https://github.com/paulo-faulstich/fintech-cookbook"><img src="assets/cases/fintech-cookbook.png" alt="Fintech Cookbook — One fintech product decision. One experiment you can run. Every two weeks." width="100%"></a>
 <h3><a href="https://github.com/paulo-faulstich/fintech-cookbook">Fintech Cookbook</a></h3>
 <sub>Compliance · Payments · Open source</sub>
-<p>Runnable fintech recipes, one every two weeks, each with the product decision and the metric behind it. The first screens merchants against the real OFAC and UK sanctions lists.</p>
+<p>When should a merchant have to wait for a manual review? The first recipe compares two ways to screen merchants against sanctions lists.</p>
 <a href="https://github.com/paulo-faulstich/fintech-cookbook"><img src="https://img.shields.io/badge/Recipes-24292f?style=flat-square" alt="Recipes"></a>
 <a href="https://paulofaulstich.com/fintech-cookbook/"><img src="https://img.shields.io/badge/Newsletter-1F5C63?style=flat-square" alt="Newsletter"></a>
 </td>
